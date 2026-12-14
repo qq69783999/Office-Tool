@@ -15,11 +15,11 @@
     <sys:String x:Key="Eula.Content">Prin utilizarea acestui software, sunteți de acord cu [Termenii licenței pentru software]({0}) și cu [Contractul de furnizare a serviciilor Microsoft]({1}).&#x000A;&#x000A;Acest software este destinat strict utilizării necomerciale. Dacă nu sunteți de acord cu acești termeni, faceți clic pe „Nu” pentru a ieși din aplicație.</sys:String>
 
     <!-- Custom control -->
-    <sys:String x:Key="Yerong_String_ToggleButton.Unset">Nesetat</sys:String>
-    <sys:String x:Key="Yerong_String_ToggleButton.Off">Dezactivat</sys:String>
-    <sys:String x:Key="Yerong_String_ToggleButton.On">Activat</sys:String>
-    <sys:String x:Key="Yerong_String_MicaMenu.Name">Meniu</sys:String>
-    <sys:String x:Key="Yerong_String_MicaMenu.HelpText">Faceți clic pentru a deschide meniul contextual.</sys:String>
+    <sys:String x:Key="CC_String_ToggleButton.Unset">Nesetat</sys:String>
+    <sys:String x:Key="CC_String_ToggleButton.Off">Dezactivat</sys:String>
+    <sys:String x:Key="CC_String_ToggleButton.On">Activat</sys:String>
+    <sys:String x:Key="CC_String_MicaMenu.Name">Meniu</sys:String>
+    <sys:String x:Key="CC_String_MicaMenu.HelpText">Faceți clic pentru a deschide meniul contextual.</sys:String>
 
     <!-- Title bar -->
     <sys:String x:Key="Title_Bar_GoBack_Button">Înapoi</sys:String>
@@ -551,9 +551,6 @@
     <sys:String x:Key="Convert_File">Fișier</sys:String>
     <sys:String x:Key="Convert_NewFormat">Format nou</sys:String>
     <sys:String x:Key="Convert_Open_File_Location">_Deschideți locația fișierului</sys:String>
-    <sys:String x:Key="Convert_Page_Count">Pagina {0} din {1}</sys:String>
-    <sys:String x:Key="Convert_Previous_Page">Pagina anterioară</sys:String>
-    <sys:String x:Key="Convert_Next_Page">Pagina următoare</sys:String>
 
     <sys:String x:Key="Convert_Settings">Setări conversie</sys:String>
     <sys:String x:Key="Convert_Settings.Description">Ajustați setările.</sys:String>
@@ -563,8 +560,8 @@
     <sys:String x:Key="Convert_Delete.Description">Mutați fișierul original în Coșul de reciclare după conversia reușită. Dacă Coșul de reciclare nu este disponibil, fișierul va fi șters definitiv.</sys:String>
     <sys:String x:Key="Convert_HideUI">Ascundeți interfața utilizator</sys:String>
     <sys:String x:Key="Convert_HideUI.Description">Ascundeți fereastra de alertă când Office lucrează.</sys:String>
-    <sys:String x:Key="Convert_Rows_Per_Page">Rânduri pe pagină</sys:String>
-    <sys:String x:Key="Convert_Rows_Per_Page.Description">Setați numărul de fișiere afișate pe pagină în lista de fișiere.</sys:String>
+    <sys:String x:Key="Convert_DataGrid_Height">Table height</sys:String>
+    <sys:String x:Key="Convert_DataGrid_Height.Description">Set the height of the file list.</sys:String>
 
     <!-- File types -->
     <!-- Common -->
@@ -670,8 +667,8 @@
     <sys:String x:Key="Hash_Checker_SHA3_256.Description">Activați sau dezactivați calculul SHA3-256, acceptat doar pe Windows 11 build 25324 sau mai nou.</sys:String>
     <sys:String x:Key="Hash_Checker_SHA3_384.Description">Activați sau dezactivați calculul SHA3-384, acceptat doar pe Windows 11 build 25324 sau mai nou.</sys:String>
     <sys:String x:Key="Hash_Checker_SHA3_512.Description">Activați sau dezactivați calculul SHA3-512, acceptat doar pe Windows 11 build 25324 sau mai nou.</sys:String>
-    <sys:String x:Key="Hash_Checker_Rows_Per_Page">Rânduri pe pagină</sys:String>
-    <sys:String x:Key="Hash_Checker_Rows_Per_Page.Description">Setați numărul de fișiere afișate pe pagină în lista de fișiere.</sys:String>
+    <sys:String x:Key="Hash_Checker_DataGrid_Height">Table height</sys:String>
+    <sys:String x:Key="Hash_Checker_DataGrid_Height.Description">Set the height of the file list.</sys:String>
 
     <sys:String x:Key="Hash_Checker_File_List">Lista de fișiere</sys:String>
     <sys:String x:Key="Hash_Checker_TypeToSearch">Tastați pentru a compara valoarea hash.</sys:String>
@@ -694,13 +691,11 @@
     <sys:String x:Key="Hash_Checker_Open_File_Location">_Deschide locația fișierului</sys:String>
     <sys:String x:Key="Hash_Checker_Copy_Hash_Value">Copiază valoarea _hash</sys:String>
     <sys:String x:Key="Hash_Checker_Create_Hash_File">Creează fișier(e) h_ash</sys:String>
-    <sys:String x:Key="Hash_Checker_Page_Count">Pagina {0} din {1}</sys:String>
-    <sys:String x:Key="Hash_Checker_Previous_Page">Pagina anterioară</sys:String>
-    <sys:String x:Key="Hash_Checker_Next_Page">Pagina următoare</sys:String>
     <sys:String x:Key="Hash_Checker_CompareMessage">S-au verificat valorile hash pentru {0} fișier(e), {1} cu succes, {2} eșuate, {3} ignorate.</sys:String>
-    <sys:String x:Key="Hash_Checker_CompareMessage.Failed">Valorile hash pentru următorul(ele) fișier(e) nu se potrivesc:</sys:String>
-    <sys:String x:Key="Hash_Checker_CompareMessage.Error">Au apărut erori la procesarea următorului(elor) fișier(e):</sys:String>
-    <sys:String x:Key="Hash_Checker_CompareMessage.Skipped">Următorul(ele) fișier(e) au fost ignorate deoarece valoarea hash nu a putut fi găsită:</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult">Verification</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult.Failed">The hash value does not match, or an error occurred during the verification process.</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult.Skipped">This file has been skipped because its hash value could not be found.</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult.Succeeded">Hash value verification passed.</sys:String>
 
     <!-- Settings page -->
     <sys:String x:Key="Settings_General">General</sys:String>
@@ -865,7 +860,6 @@
     <sys:String x:Key="Task_Removing_Office">Eliminare Office.</sys:String>
     <sys:String x:Key="Task_Repairing_WMI">Se repară componentele WMI, vă rugăm să așteptați.</sys:String>
     <sys:String x:Key="Task_Converting_Documents">Se convertesc documentele Office, {0} rămase.</sys:String>
-    <sys:String x:Key="Task_Importing_Files">Se importă fișierele, vă rugăm să așteptați.</sys:String>
     <sys:String x:Key="Task_Computing_Hash">Se calculează hash-ul, {0} fișier(e) rămase.</sys:String>
     <sys:String x:Key="Task_Exporting_Hash">Se exportă rezultatele, vă rugăm să așteptați.</sys:String>
     <sys:String x:Key="Task_Installing_App">Se instalează {0}, vă rugăm să așteptați.</sys:String>

@@ -15,11 +15,11 @@
     <sys:String x:Key="Eula.Content">Dengan menggunakan perangkat lunak ini, Anda menyetujui [Ketentuan Lisensi Perangkat Lunak]({0}) dan [Perjanjian Layanan Microsoft]({1}).&#x000A;&#x000A;Perangkat lunak ini hanya untuk penggunaan non-komersial. Jika Anda tidak menyetujui ketentuan ini, klik "Tidak" untuk keluar dari aplikasi.</sys:String>
 
     <!-- Custom control -->
-    <sys:String x:Key="Yerong_String_ToggleButton.Unset">Tidak diatur</sys:String>
-    <sys:String x:Key="Yerong_String_ToggleButton.Off">Mati</sys:String>
-    <sys:String x:Key="Yerong_String_ToggleButton.On">Nyala</sys:String>
-    <sys:String x:Key="Yerong_String_MicaMenu.Name">Menu</sys:String>
-    <sys:String x:Key="Yerong_String_MicaMenu.HelpText">Klik untuk membuka menu konteks.</sys:String>
+    <sys:String x:Key="CC_String_ToggleButton.Unset">Tidak diatur</sys:String>
+    <sys:String x:Key="CC_String_ToggleButton.Off">Mati</sys:String>
+    <sys:String x:Key="CC_String_ToggleButton.On">Nyala</sys:String>
+    <sys:String x:Key="CC_String_MicaMenu.Name">Menu</sys:String>
+    <sys:String x:Key="CC_String_MicaMenu.HelpText">Klik untuk membuka menu konteks.</sys:String>
 
     <!-- Title bar -->
     <sys:String x:Key="Title_Bar_GoBack_Button">Kembali</sys:String>
@@ -551,9 +551,6 @@
     <sys:String x:Key="Convert_File">Berkas</sys:String>
     <sys:String x:Key="Convert_NewFormat">Format baru</sys:String>
     <sys:String x:Key="Convert_Open_File_Location">_Buka lokasi berkas</sys:String>
-    <sys:String x:Key="Convert_Page_Count">Halaman {0} dari {1}</sys:String>
-    <sys:String x:Key="Convert_Previous_Page">Halamam sebelumnya</sys:String>
-    <sys:String x:Key="Convert_Next_Page">Halaman berikutnya</sys:String>
 
     <sys:String x:Key="Convert_Settings">Pengaturan konversi</sys:String>
     <sys:String x:Key="Convert_Settings.Description">Menyesuaikan pengaturan.</sys:String>
@@ -563,8 +560,8 @@
     <sys:String x:Key="Convert_Delete.Description">Pindahkan berkas asli ke Recycle Bin setelah proses konversi selesai. Jika Recycle Bin tidak tersedia, berkasnya akan terhapus permanen.</sys:String>
     <sys:String x:Key="Convert_HideUI">Sembunyikan antarmuka pengguna</sys:String>
     <sys:String x:Key="Convert_HideUI.Description">Sembunyikan jendela ketika Office sedang berjalan.</sys:String>
-    <sys:String x:Key="Convert_Rows_Per_Page">Baris per halaman</sys:String>
-    <sys:String x:Key="Convert_Rows_Per_Page.Description">Mengatur jumlah berkas yang ditampilkan per halaman dalam daftar.</sys:String>
+    <sys:String x:Key="Convert_DataGrid_Height">Table height</sys:String>
+    <sys:String x:Key="Convert_DataGrid_Height.Description">Set the height of the file list.</sys:String>
 
     <!-- File types -->
     <!-- Common -->
@@ -670,8 +667,8 @@
     <sys:String x:Key="Hash_Checker_SHA3_256.Description">Aktifkan atau nonaktifkan hitungan SHA3-256, hanya didukung pada Windows 11 build 25324 atau diatasnya.</sys:String>
     <sys:String x:Key="Hash_Checker_SHA3_384.Description">Aktifkan atau nonaktifkan hitungan SHA3-384, hanya didukung pada Windows 11 build 25324 atau diatasnya.</sys:String>
     <sys:String x:Key="Hash_Checker_SHA3_512.Description">Aktifkan atau nonaktifkan hitungan SHA3-512 hanya didukung pada Windows 11 build 25324 atau diatasnya.</sys:String>
-    <sys:String x:Key="Hash_Checker_Rows_Per_Page">Baris pada halaman</sys:String>
-    <sys:String x:Key="Hash_Checker_Rows_Per_Page.Description">Mengatur jumlah berkas yang ditampilkan per halaman dalam daftar.</sys:String>
+    <sys:String x:Key="Hash_Checker_DataGrid_Height">Table height</sys:String>
+    <sys:String x:Key="Hash_Checker_DataGrid_Height.Description">Set the height of the file list.</sys:String>
 
     <sys:String x:Key="Hash_Checker_File_List">Daftar berkas</sys:String>
     <sys:String x:Key="Hash_Checker_TypeToSearch">Ketik untuk membandingkan nilai hash.</sys:String>
@@ -694,13 +691,11 @@
     <sys:String x:Key="Hash_Checker_Open_File_Location">_Buka lokasi berkas</sys:String>
     <sys:String x:Key="Hash_Checker_Copy_Hash_Value">Salin nilai _hash</sys:String>
     <sys:String x:Key="Hash_Checker_Create_Hash_File">Buat berkash h_ash</sys:String>
-    <sys:String x:Key="Hash_Checker_Page_Count">Halaman {0} dari {1}</sys:String>
-    <sys:String x:Key="Hash_Checker_Previous_Page">Halaman sebelumnya</sys:String>
-    <sys:String x:Key="Hash_Checker_Next_Page">Halaman berikutnya</sys:String>
     <sys:String x:Key="Hash_Checker_CompareMessage">Nilai hash diperisa untuk {0} berkas, {1} berhasil, {2} gagal, {3} dilangkahi.</sys:String>
-    <sys:String x:Key="Hash_Checker_CompareMessage.Failed">Nilai hash pada berkas berikut tidak sama:</sys:String>
-    <sys:String x:Key="Hash_Checker_CompareMessage.Error">Kesalahan terjadi ketika memproses berkas berikut:</sys:String>
-    <sys:String x:Key="Hash_Checker_CompareMessage.Skipped">Berkas berikut yang terlangkahi karena nilai hash tidak ditemukan:</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult">Verification</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult.Failed">The hash value does not match, or an error occurred during the verification process.</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult.Skipped">This file has been skipped because its hash value could not be found.</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult.Succeeded">Hash value verification passed.</sys:String>
 
     <!-- Settings page -->
     <sys:String x:Key="Settings_General">Umum</sys:String>
@@ -865,7 +860,6 @@
     <sys:String x:Key="Task_Removing_Office">Membersihkan Office.</sys:String>
     <sys:String x:Key="Task_Repairing_WMI">Memperbaiki komponen WMI, silakan tunggu.</sys:String>
     <sys:String x:Key="Task_Converting_Documents">Mengonversikan dokumen Office, tersisa {0}.</sys:String>
-    <sys:String x:Key="Task_Importing_Files">Mengimpor berkas, silakan tunggu.</sys:String>
     <sys:String x:Key="Task_Computing_Hash">Menghitung hash, tersisa {0} berkas.</sys:String>
     <sys:String x:Key="Task_Exporting_Hash">Mengekspor hasil, silakan tunggu.</sys:String>
     <sys:String x:Key="Task_Installing_App">Memasang {0}, silakan tunggu.</sys:String>

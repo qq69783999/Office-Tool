@@ -15,11 +15,11 @@
     <sys:String x:Key="Eula.Content">Bu yazılımı kullanarak [Yazılım Lisans Koşulları]({0}) ve [Microsoft Hizmet Sözleşmesi]({1}) hükümlerini kabul etmiş olursunuz.&#x000A;&#x000A;Bu yazılım yalnızca ticari olmayan kullanım içindir. Bu koşulları kabul etmiyorsanız uygulamadan çıkmak için "Hayır" düğmesine tıklayın.</sys:String>
 
     <!-- Custom control -->
-    <sys:String x:Key="Yerong_String_ToggleButton.Unset">Ayarı kaldır</sys:String>
-    <sys:String x:Key="Yerong_String_ToggleButton.Off">Kapalı</sys:String>
-    <sys:String x:Key="Yerong_String_ToggleButton.On">Açık</sys:String>
-    <sys:String x:Key="Yerong_String_MicaMenu.Name">Menü</sys:String>
-    <sys:String x:Key="Yerong_String_MicaMenu.HelpText">Bağlam menüsünü açmak için tıklayın.</sys:String>
+    <sys:String x:Key="CC_String_ToggleButton.Unset">Ayarı kaldır</sys:String>
+    <sys:String x:Key="CC_String_ToggleButton.Off">Kapalı</sys:String>
+    <sys:String x:Key="CC_String_ToggleButton.On">Açık</sys:String>
+    <sys:String x:Key="CC_String_MicaMenu.Name">Menü</sys:String>
+    <sys:String x:Key="CC_String_MicaMenu.HelpText">Bağlam menüsünü açmak için tıklayın.</sys:String>
 
     <!-- Title bar -->
     <sys:String x:Key="Title_Bar_GoBack_Button">Back</sys:String>
@@ -551,9 +551,6 @@
     <sys:String x:Key="Convert_File">Dosya</sys:String>
     <sys:String x:Key="Convert_NewFormat">Yeni Biçim</sys:String>
     <sys:String x:Key="Convert_Open_File_Location">_Dosya konumunu aç</sys:String>
-    <sys:String x:Key="Convert_Page_Count">Sayfa {0} of {1}</sys:String>
-    <sys:String x:Key="Convert_Previous_Page">Önceki Sayfa</sys:String>
-    <sys:String x:Key="Convert_Next_Page">Sonraki Sayfa</sys:String>
 
     <sys:String x:Key="Convert_Settings">Dönüştürme Ayarları</sys:String>
     <sys:String x:Key="Convert_Settings.Description">Dönüştürme ayarlarının yapılmasını sağlar</sys:String>
@@ -563,8 +560,8 @@
     <sys:String x:Key="Convert_Delete.Description">Başarılı dönüştürme işleminden sonra orjinal dosyayı Geri Dönüşüm Kutusu'na taşır. Geri Dönüşüm Kutusu kullanılamıyorsa,dosya kalıcı olarak silinir.</sys:String>
     <sys:String x:Key="Convert_HideUI">Kullanıcı arayüzünü gizle</sys:String>
     <sys:String x:Key="Convert_HideUI.Description">Office çalışırken uyarı penceresini gizler.</sys:String>
-    <sys:String x:Key="Convert_Rows_Per_Page">Sayfa başına satırlar</sys:String>
-    <sys:String x:Key="Convert_Rows_Per_Page.Description">Dosya listesinde sayfa başına görüntülenen dosya sayısını ayarlayın.</sys:String>
+    <sys:String x:Key="Convert_DataGrid_Height">Table height</sys:String>
+    <sys:String x:Key="Convert_DataGrid_Height.Description">Set the height of the file list.</sys:String>
 
     <!-- File types -->
     <!-- Common -->
@@ -670,8 +667,8 @@
     <sys:String x:Key="Hash_Checker_SHA3_256.Description">SHA3-256 hesaplamayı etkinleştirin veya devre dışı bırakın, yalnızca Windows 11 build 25324 veya sonraki sürümlerde desteklenir.</sys:String>
     <sys:String x:Key="Hash_Checker_SHA3_384.Description">SHA3-384 hesaplamayı etkinleştirin veya devre dışı bırakın, yalnızca Windows 11 build 25324 veya sonraki sürümlerde desteklenir.</sys:String>
     <sys:String x:Key="Hash_Checker_SHA3_512.Description">SHA3-512 hesaplamayı etkinleştirin veya devre dışı bırakın, yalnızca Windows 11 build 25324 veya sonraki sürümlerde desteklenir.</sys:String>
-    <sys:String x:Key="Hash_Checker_Rows_Per_Page">Sayfa başına satırlar</sys:String>
-    <sys:String x:Key="Hash_Checker_Rows_Per_Page.Description">Dosya listesinde sayfa başına görüntülenen dosya sayısını ayarlayın.</sys:String>
+    <sys:String x:Key="Hash_Checker_DataGrid_Height">Table height</sys:String>
+    <sys:String x:Key="Hash_Checker_DataGrid_Height.Description">Set the height of the file list.</sys:String>
 
     <sys:String x:Key="Hash_Checker_File_List">Dosya listesi</sys:String>
     <sys:String x:Key="Hash_Checker_TypeToSearch">Karşılaştırılacak Hash değerini yazın</sys:String>
@@ -694,13 +691,11 @@
     <sys:String x:Key="Hash_Checker_Open_File_Location">_Dosya(lar)ın konumunu aç</sys:String>
     <sys:String x:Key="Hash_Checker_Copy_Hash_Value">_Hash değerini kopyala</sys:String>
     <sys:String x:Key="Hash_Checker_Create_Hash_File">h_ash dosya(ları) oluştur</sys:String>
-    <sys:String x:Key="Hash_Checker_Page_Count">Sayfa {0} of {1}</sys:String>
-    <sys:String x:Key="Hash_Checker_Previous_Page">Önceki Sayfa</sys:String>
-    <sys:String x:Key="Hash_Checker_Next_Page">Sonraki Sayfa</sys:String>
     <sys:String x:Key="Hash_Checker_CompareMessage">{0} dosya için karma değerleri kontrol edildi, {1} başarılı, {2} başarısız, {3} atlandı.</sys:String>
-    <sys:String x:Key="Hash_Checker_CompareMessage.Failed">Aşağıdaki dosya(lar)ın karma değerleri eşleşmiyor:</sys:String>
-    <sys:String x:Key="Hash_Checker_CompareMessage.Error">Aşağıdaki dosya(lar) işlenirken hatalar oluştu:</sys:String>
-    <sys:String x:Key="Hash_Checker_CompareMessage.Skipped">Aşağıdaki dosya(lar) karma değeri bulunamadığından atlandı:</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult">Verification</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult.Failed">The hash value does not match, or an error occurred during the verification process.</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult.Skipped">This file has been skipped because its hash value could not be found.</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult.Succeeded">Hash value verification passed.</sys:String>
 
     <!-- Settings page -->
     <sys:String x:Key="Settings_General">Genel</sys:String>
@@ -865,7 +860,6 @@
     <sys:String x:Key="Task_Removing_Office">Office kaldırılıyor, lütfen bekleyin.</sys:String>
     <sys:String x:Key="Task_Repairing_WMI">WMI bileşenleri onarılıyor, lütfen bekleyin.</sys:String>
     <sys:String x:Key="Task_Converting_Documents">Office belgeleri dönüştürülüyor, {0} kaldı.</sys:String>
-    <sys:String x:Key="Task_Importing_Files">Dosyalar içe aktarılıyor, lütfen bekleyin.</sys:String>
     <sys:String x:Key="Task_Computing_Hash">Hash değeri hesaplanıyor, {0} dosya kaldı.</sys:String>
     <sys:String x:Key="Task_Exporting_Hash">Sonuçlar dışa aktarılıyor, lütfen bekleyin.</sys:String>
     <sys:String x:Key="Task_Installing_App">{0} yükleniyor, lütfen bekleyin.</sys:String>

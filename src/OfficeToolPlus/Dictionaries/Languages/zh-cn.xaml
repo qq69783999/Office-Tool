@@ -15,11 +15,11 @@
     <sys:String x:Key="Eula.Content">使用本软件即表示您同意[软件许可条款]({0})和[微软服务协议]({1})。&#x000A;&#x000A;本软件仅限非商业用途使用。如果您不同意这些条款，请点击“否”以退出应用程序。</sys:String>
 
     <!-- Custom control -->
-    <sys:String x:Key="Yerong_String_ToggleButton.Unset">未设置</sys:String>
-    <sys:String x:Key="Yerong_String_ToggleButton.Off">关</sys:String>
-    <sys:String x:Key="Yerong_String_ToggleButton.On">开</sys:String>
-    <sys:String x:Key="Yerong_String_MicaMenu.Name">菜单</sys:String>
-    <sys:String x:Key="Yerong_String_MicaMenu.HelpText">点击以打开上下文菜单。</sys:String>
+    <sys:String x:Key="CC_String_ToggleButton.Unset">未设置</sys:String>
+    <sys:String x:Key="CC_String_ToggleButton.Off">关</sys:String>
+    <sys:String x:Key="CC_String_ToggleButton.On">开</sys:String>
+    <sys:String x:Key="CC_String_MicaMenu.Name">菜单</sys:String>
+    <sys:String x:Key="CC_String_MicaMenu.HelpText">点击以打开上下文菜单。</sys:String>
 
     <!-- Title bar -->
     <sys:String x:Key="Title_Bar_GoBack_Button">返回</sys:String>
@@ -551,9 +551,6 @@
     <sys:String x:Key="Convert_File">文件</sys:String>
     <sys:String x:Key="Convert_NewFormat">新格式</sys:String>
     <sys:String x:Key="Convert_Open_File_Location">打开文件位置(_O)</sys:String>
-    <sys:String x:Key="Convert_Page_Count">第 {0} 页，共 {1} 页</sys:String>
-    <sys:String x:Key="Convert_Previous_Page">上一页</sys:String>
-    <sys:String x:Key="Convert_Next_Page">下一页</sys:String>
 
     <sys:String x:Key="Convert_Settings">设置</sys:String>
     <sys:String x:Key="Convert_Settings.Description">调整各项设置。</sys:String>
@@ -563,8 +560,8 @@
     <sys:String x:Key="Convert_Delete.Description">转换成功后将原文件移动到回收站。如果回收站不可用，文件将被永久删除。</sys:String>
     <sys:String x:Key="Convert_HideUI">隐藏用户界面</sys:String>
     <sys:String x:Key="Convert_HideUI.Description">Office 工作时不显示任何提示框。</sys:String>
-    <sys:String x:Key="Convert_Rows_Per_Page">每页行数</sys:String>
-    <sys:String x:Key="Convert_Rows_Per_Page.Description">设置文件列表中每页显示的文件数量。</sys:String>
+    <sys:String x:Key="Convert_DataGrid_Height">表格高度</sys:String>
+    <sys:String x:Key="Convert_DataGrid_Height.Description">设置文件列表的表格高度。</sys:String>
 
     <!-- File types -->
     <!-- Common -->
@@ -670,8 +667,8 @@
     <sys:String x:Key="Hash_Checker_SHA3_256.Description">开启或关闭 SHA3-256 计算，仅支持 Windows 11 build 25324 或者更高版本。</sys:String>
     <sys:String x:Key="Hash_Checker_SHA3_384.Description">开启或关闭 SHA3-384 计算，仅支持 Windows 11 build 25324 或者更高版本。</sys:String>
     <sys:String x:Key="Hash_Checker_SHA3_512.Description">开启或关闭 SHA3-512 计算，仅支持 Windows 11 build 25324 或者更高版本。</sys:String>
-    <sys:String x:Key="Hash_Checker_Rows_Per_Page">每页行数</sys:String>
-    <sys:String x:Key="Hash_Checker_Rows_Per_Page.Description">设置文件列表中每页显示的文件数量。</sys:String>
+    <sys:String x:Key="Hash_Checker_DataGrid_Height">表格高度</sys:String>
+    <sys:String x:Key="Hash_Checker_DataGrid_Height.Description">设置文件列表的表格高度。</sys:String>
 
     <sys:String x:Key="Hash_Checker_File_List">文件列表</sys:String>
     <sys:String x:Key="Hash_Checker_TypeToSearch">键入以比较哈希值</sys:String>
@@ -694,13 +691,11 @@
     <sys:String x:Key="Hash_Checker_Open_File_Location">打开文件位置(_O)</sys:String>
     <sys:String x:Key="Hash_Checker_Copy_Hash_Value">复制哈希值(_H)</sys:String>
     <sys:String x:Key="Hash_Checker_Create_Hash_File">创建哈希文件(_A)</sys:String>
-    <sys:String x:Key="Hash_Checker_Page_Count">第 {0} 页，共 {1} 页</sys:String>
-    <sys:String x:Key="Hash_Checker_Previous_Page">上一页</sys:String>
-    <sys:String x:Key="Hash_Checker_Next_Page">下一页</sys:String>
     <sys:String x:Key="Hash_Checker_CompareMessage">已检查 {0} 个文件的哈希值，其中 {1} 个成功，{2} 个失败，跳过了 {3} 个文件。</sys:String>
-    <sys:String x:Key="Hash_Checker_CompareMessage.Failed">这些文件的哈希值不匹配：</sys:String>
-    <sys:String x:Key="Hash_Checker_CompareMessage.Error">处理这些文件时发生错误：</sys:String>
-    <sys:String x:Key="Hash_Checker_CompareMessage.Skipped">这些文件由于找不到哈希值，因此已跳过：</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult">校验结果</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult.Failed">哈希值不匹配，或在校验过程中发生错误</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult.Skipped">由于无法找到其哈希值，此文件已跳过</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult.Succeeded">哈希值校验通过</sys:String>
 
     <!-- Settings page -->
     <sys:String x:Key="Settings_General">常规</sys:String>
@@ -865,7 +860,6 @@
     <sys:String x:Key="Task_Removing_Office">正在移除 Office...</sys:String>
     <sys:String x:Key="Task_Repairing_WMI">正在修复 WMI 组件...</sys:String>
     <sys:String x:Key="Task_Converting_Documents">正在转换 Office 文档，剩余 {0} 个</sys:String>
-    <sys:String x:Key="Task_Importing_Files">正在导入文件...</sys:String>
     <sys:String x:Key="Task_Computing_Hash">正在计算哈希值，剩余 {0} 个文件</sys:String>
     <sys:String x:Key="Task_Exporting_Hash">正在导出结果...</sys:String>
     <sys:String x:Key="Task_Installing_App">正在安装 {0}...</sys:String>

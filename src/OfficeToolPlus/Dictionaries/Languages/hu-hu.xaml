@@ -15,11 +15,11 @@
     <sys:String x:Key="Eula.Content">A szoftver használatával Ön elfogadja a [Szoftverlicenc-feltételeket]({0}) és a [Microsoft szolgáltatási szerződést]({1}).&#x000A;&#x000A;Ez a szoftver kizárólag nem kereskedelmi célú használatra szolgál. Ha nem ért egyet ezekkel a feltételekkel, kattintson a „Nem” gombra az alkalmazásból való kilépéshez.</sys:String>
 
     <!-- Custom control -->
-    <sys:String x:Key="Yerong_String_ToggleButton.Unset">Nem beállított</sys:String>
-    <sys:String x:Key="Yerong_String_ToggleButton.Off">Ki</sys:String>
-    <sys:String x:Key="Yerong_String_ToggleButton.On">Be</sys:String>
-    <sys:String x:Key="Yerong_String_MicaMenu.Name">Menü</sys:String>
-    <sys:String x:Key="Yerong_String_MicaMenu.HelpText">Kattintson a gombra a helyi menü megnyitásához.</sys:String>
+    <sys:String x:Key="CC_String_ToggleButton.Unset">Nem beállított</sys:String>
+    <sys:String x:Key="CC_String_ToggleButton.Off">Ki</sys:String>
+    <sys:String x:Key="CC_String_ToggleButton.On">Be</sys:String>
+    <sys:String x:Key="CC_String_MicaMenu.Name">Menü</sys:String>
+    <sys:String x:Key="CC_String_MicaMenu.HelpText">Kattintson a gombra a helyi menü megnyitásához.</sys:String>
 
     <!-- Title bar -->
     <sys:String x:Key="Title_Bar_GoBack_Button">Vissza</sys:String>
@@ -551,9 +551,6 @@
     <sys:String x:Key="Convert_File">Fájl</sys:String>
     <sys:String x:Key="Convert_NewFormat">Új formátum</sys:String>
     <sys:String x:Key="Convert_Open_File_Location">Fájl _helyének megnyitása</sys:String>
-    <sys:String x:Key="Convert_Page_Count">{1}/{0}. oldal</sys:String>
-    <sys:String x:Key="Convert_Previous_Page">Előző oldal</sys:String>
-    <sys:String x:Key="Convert_Next_Page">Következő oldal</sys:String>
 
     <sys:String x:Key="Convert_Settings">Konvertálási beállítások</sys:String>
     <sys:String x:Key="Convert_Settings.Description">A beállítások módosítása.</sys:String>
@@ -563,8 +560,8 @@
     <sys:String x:Key="Convert_Delete.Description">A sikeres átalakítás után helyezze át az eredeti fájlt a Lomtárba. Ha a Lomtár nem érhető el, a fájl véglegesen törlődik.</sys:String>
     <sys:String x:Key="Convert_HideUI">Felhasználói felület elrejtése</sys:String>
     <sys:String x:Key="Convert_HideUI.Description">Figyelmeztető ablak elrejtése, amikor az Office működik.</sys:String>
-    <sys:String x:Key="Convert_Rows_Per_Page">Sorok oldalanként</sys:String>
-    <sys:String x:Key="Convert_Rows_Per_Page.Description">Állítsa be az oldalanként megjelenített fájlok számát a fájllistában.</sys:String>
+    <sys:String x:Key="Convert_DataGrid_Height">Table height</sys:String>
+    <sys:String x:Key="Convert_DataGrid_Height.Description">Set the height of the file list.</sys:String>
 
     <!-- File types -->
     <!-- Common -->
@@ -670,8 +667,8 @@
     <sys:String x:Key="Hash_Checker_SHA3_256.Description">SHA3-256 számítás engedélyezése vagy letiltása, csak a Windows 11 25324 vagy újabb build esetén támogatott.</sys:String>
     <sys:String x:Key="Hash_Checker_SHA3_384.Description">SHA3-384 számítás engedélyezése vagy letiltása, csak a Windows 11 25324 vagy újabb build esetén támogatott.</sys:String>
     <sys:String x:Key="Hash_Checker_SHA3_512.Description">SHA3-512 számítás engedélyezése vagy letiltása, csak a Windows 11 25324 vagy újabb build esetén támogatott.</sys:String>
-    <sys:String x:Key="Hash_Checker_Rows_Per_Page">Sorok oldalanként</sys:String>
-    <sys:String x:Key="Hash_Checker_Rows_Per_Page.Description">Állítsa be az oldalanként megjelenített fájlok számát a fájllistában.</sys:String>
+    <sys:String x:Key="Hash_Checker_DataGrid_Height">Table height</sys:String>
+    <sys:String x:Key="Hash_Checker_DataGrid_Height.Description">Set the height of the file list.</sys:String>
 
     <sys:String x:Key="Hash_Checker_File_List">Fájllista</sys:String>
     <sys:String x:Key="Hash_Checker_TypeToSearch">Kezdjen el beírni a hash-érték összehasonlításához.</sys:String>
@@ -694,13 +691,11 @@
     <sys:String x:Key="Hash_Checker_Open_File_Location">Megnyitott fájl(ok) _helye</sys:String>
     <sys:String x:Key="Hash_Checker_Copy_Hash_Value">_Hash érték másolása</sys:String>
     <sys:String x:Key="Hash_Checker_Create_Hash_File">H_ash fájl(ok) létrehozása</sys:String>
-    <sys:String x:Key="Hash_Checker_Page_Count">{1}/{0}. oldal</sys:String>
-    <sys:String x:Key="Hash_Checker_Previous_Page">Előző oldal</sys:String>
-    <sys:String x:Key="Hash_Checker_Next_Page">Következő oldal</sys:String>
     <sys:String x:Key="Hash_Checker_CompareMessage">{0} fájl(ok) hash-értékének ellenőrzése, {1} sikeres, {2} sikertelen, {3} kihagyva.</sys:String>
-    <sys:String x:Key="Hash_Checker_CompareMessage.Failed">A következő fájl(ok) hash értékei nem egyeznek:</sys:String>
-    <sys:String x:Key="Hash_Checker_CompareMessage.Error">Hiba történt a következő fájl(ok) feldolgozása során:</sys:String>
-    <sys:String x:Key="Hash_Checker_CompareMessage.Skipped">A következő fájl(ok) kimaradtak, mert a hash értéke(ik) nem található:</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult">Verification</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult.Failed">The hash value does not match, or an error occurred during the verification process.</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult.Skipped">This file has been skipped because its hash value could not be found.</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult.Succeeded">Hash value verification passed.</sys:String>
 
     <!-- Settings page -->
     <sys:String x:Key="Settings_General">Általános</sys:String>
@@ -865,7 +860,6 @@
     <sys:String x:Key="Task_Removing_Office">Az Office eltávolítása, kérjük, várjon.</sys:String>
     <sys:String x:Key="Task_Repairing_WMI">WMI összetevők javítása, kérjük, várjon.</sys:String>
     <sys:String x:Key="Task_Converting_Documents">Office-dokumentumok konvertálása, {0} maradt.</sys:String>
-    <sys:String x:Key="Task_Importing_Files">Fájlok importálása, kérjük, várjon.</sys:String>
     <sys:String x:Key="Task_Computing_Hash">Hash számítása, {0} fájl maradt.</sys:String>
     <sys:String x:Key="Task_Exporting_Hash">Eredmények exportálása, kérem várjon.</sys:String>
     <sys:String x:Key="Task_Installing_App">Telepítés {0}, kérjük, várjon.</sys:String>

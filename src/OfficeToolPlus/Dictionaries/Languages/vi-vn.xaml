@@ -15,11 +15,11 @@
     <sys:String x:Key="Eula.Content">Bằng việc sử dụng phần mềm này, bạn đồng ý với [Điều khoản cấp phép phần mềm]({0}) và [Thỏa thuận dịch vụ của Microsoft]({1}).&#x000A;&#x000A;Phần mềm này chỉ dành riêng cho mục đích sử dụng phi thương mại. Nếu bạn không đồng ý với các điều khoản này, hãy nhấp vào "Không" để thoát khỏi ứng dụng.</sys:String>
 
     <!-- Custom control -->
-    <sys:String x:Key="Yerong_String_ToggleButton.Unset">Bỏ chọn</sys:String>
-    <sys:String x:Key="Yerong_String_ToggleButton.Off">Tắt</sys:String>
-    <sys:String x:Key="Yerong_String_ToggleButton.On">Bật</sys:String>
-    <sys:String x:Key="Yerong_String_MicaMenu.Name">Menu</sys:String>
-    <sys:String x:Key="Yerong_String_MicaMenu.HelpText">Nhấn để mở menu ngữ cảnh.</sys:String>
+    <sys:String x:Key="CC_String_ToggleButton.Unset">Bỏ chọn</sys:String>
+    <sys:String x:Key="CC_String_ToggleButton.Off">Tắt</sys:String>
+    <sys:String x:Key="CC_String_ToggleButton.On">Bật</sys:String>
+    <sys:String x:Key="CC_String_MicaMenu.Name">Menu</sys:String>
+    <sys:String x:Key="CC_String_MicaMenu.HelpText">Nhấn để mở menu ngữ cảnh.</sys:String>
 
     <!-- Title bar -->
     <sys:String x:Key="Title_Bar_GoBack_Button">Quay lại</sys:String>
@@ -551,9 +551,6 @@
     <sys:String x:Key="Convert_File">Tệp</sys:String>
     <sys:String x:Key="Convert_NewFormat">Định dạng mới</sys:String>
     <sys:String x:Key="Convert_Open_File_Location">Mở vị trí tệp (_O)</sys:String>
-    <sys:String x:Key="Convert_Page_Count">Trang {0} / {1}</sys:String>
-    <sys:String x:Key="Convert_Previous_Page">Trang trước</sys:String>
-    <sys:String x:Key="Convert_Next_Page">Trang sau</sys:String>
 
     <sys:String x:Key="Convert_Settings">Cài đặt chuyển đổi</sys:String>
     <sys:String x:Key="Convert_Settings.Description">Điều chỉnh cài đặt.</sys:String>
@@ -563,8 +560,8 @@
     <sys:String x:Key="Convert_Delete.Description">Chuyển tệp gốc vào Thùng rác sau khi chuyển đổi thành công. Nếu Thùng rác không khả dụng, tệp sẽ bị xóa vĩnh viễn.</sys:String>
     <sys:String x:Key="Convert_HideUI">Ẩn giao diện người dùng</sys:String>
     <sys:String x:Key="Convert_HideUI.Description">Ẩn cửa sổ cảnh báo khi Office đang hoạt động.</sys:String>
-    <sys:String x:Key="Convert_Rows_Per_Page">Số hàng mỗi trang</sys:String>
-    <sys:String x:Key="Convert_Rows_Per_Page.Description">Đặt số lượng tệp hiển thị trên mỗi trang trong danh sách tệp.</sys:String>
+    <sys:String x:Key="Convert_DataGrid_Height">Table height</sys:String>
+    <sys:String x:Key="Convert_DataGrid_Height.Description">Set the height of the file list.</sys:String>
 
     <!-- File types -->
     <!-- Common -->
@@ -670,8 +667,8 @@
     <sys:String x:Key="Hash_Checker_SHA3_256.Description">Bật hoặc tắt tính toán SHA3-256, chỉ hỗ trợ trên Windows 11 build 25324 trở lên.</sys:String>
     <sys:String x:Key="Hash_Checker_SHA3_384.Description">Bật hoặc tắt tính toán SHA3-384, chỉ hỗ trợ trên Windows 11 build 25324 trở lên.</sys:String>
     <sys:String x:Key="Hash_Checker_SHA3_512.Description">Bật hoặc tắt tính toán SHA3-512, chỉ hỗ trợ trên Windows 11 build 25324 trở lên.</sys:String>
-    <sys:String x:Key="Hash_Checker_Rows_Per_Page">Số hàng mỗi trang</sys:String>
-    <sys:String x:Key="Hash_Checker_Rows_Per_Page.Description">Đặt số lượng tệp hiển thị trên mỗi trang trong danh sách tệp.</sys:String>
+    <sys:String x:Key="Hash_Checker_DataGrid_Height">Table height</sys:String>
+    <sys:String x:Key="Hash_Checker_DataGrid_Height.Description">Set the height of the file list.</sys:String>
 
     <sys:String x:Key="Hash_Checker_File_List">Danh sách tệp</sys:String>
     <sys:String x:Key="Hash_Checker_TypeToSearch">Nhập để so sánh giá trị hash.</sys:String>
@@ -694,13 +691,11 @@
     <sys:String x:Key="Hash_Checker_Open_File_Location">Mở vị trí tệp (_O)</sys:String>
     <sys:String x:Key="Hash_Checker_Copy_Hash_Value">Sao chép giá trị hash (_H)</sys:String>
     <sys:String x:Key="Hash_Checker_Create_Hash_File">Tạo tệp hash (_A)</sys:String>
-    <sys:String x:Key="Hash_Checker_Page_Count">Trang {0} / {1}</sys:String>
-    <sys:String x:Key="Hash_Checker_Previous_Page">Trang trước</sys:String>
-    <sys:String x:Key="Hash_Checker_Next_Page">Trang sau</sys:String>
     <sys:String x:Key="Hash_Checker_CompareMessage">Đã kiểm tra giá trị hash cho {0} tệp, {1} thành công, {2} thất bại, {3} bị bỏ qua.</sys:String>
-    <sys:String x:Key="Hash_Checker_CompareMessage.Failed">Giá trị hash của các tệp sau không khớp:</sys:String>
-    <sys:String x:Key="Hash_Checker_CompareMessage.Error">Đã xảy ra lỗi khi xử lý các tệp sau:</sys:String>
-    <sys:String x:Key="Hash_Checker_CompareMessage.Skipped">Các tệp sau bị bỏ qua vì không tìm thấy giá trị hash:</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult">Verification</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult.Failed">The hash value does not match, or an error occurred during the verification process.</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult.Skipped">This file has been skipped because its hash value could not be found.</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult.Succeeded">Hash value verification passed.</sys:String>
 
     <!-- Settings page -->
     <sys:String x:Key="Settings_General">Chung</sys:String>
@@ -865,7 +860,6 @@
     <sys:String x:Key="Task_Removing_Office">Đang xóa Office, xin chờ.</sys:String>
     <sys:String x:Key="Task_Repairing_WMI">Đang sửa chữa các thành phần WMI, xin chờ.</sys:String>
     <sys:String x:Key="Task_Converting_Documents">Đang chuyển đổi tài liệu Office(s), còn lại {0}.</sys:String>
-    <sys:String x:Key="Task_Importing_Files">Đang nhập tệp, xin chờ.</sys:String>
     <sys:String x:Key="Task_Computing_Hash">Đang tính hàm băm, {0} tệp, còn lại(s).</sys:String>
     <sys:String x:Key="Task_Exporting_Hash">Đang xuất kết quả, xin chờ.</sys:String>
     <sys:String x:Key="Task_Installing_App">Đang cài đặt {0}, xin chờ.</sys:String>

@@ -15,11 +15,11 @@
     <sys:String x:Key="Eula.Content">Usando questo software, accetti le [Condizioni di licenza con l'utente finale]({0}) e il [Contratto di Servizi Microsoft]({1}).&#x000A;&#x000A;Questo software è destinato esclusivamente a un uso non commerciale.&#x000A;Se non accetti queste condizioni, seleziona 'No' per uscire dall'applicazione.</sys:String>
 
     <!-- Custom control -->
-    <sys:String x:Key="Yerong_String_ToggleButton.Unset">Non impostato</sys:String>
-    <sys:String x:Key="Yerong_String_ToggleButton.Off">OFF</sys:String>
-    <sys:String x:Key="Yerong_String_ToggleButton.On">ON</sys:String>
-    <sys:String x:Key="Yerong_String_MicaMenu.Name">Menu</sys:String>
-    <sys:String x:Key="Yerong_String_MicaMenu.HelpText">Clic per aprire il menu contestuale.</sys:String>
+    <sys:String x:Key="CC_String_ToggleButton.Unset">Non impostato</sys:String>
+    <sys:String x:Key="CC_String_ToggleButton.Off">OFF</sys:String>
+    <sys:String x:Key="CC_String_ToggleButton.On">ON</sys:String>
+    <sys:String x:Key="CC_String_MicaMenu.Name">Menu</sys:String>
+    <sys:String x:Key="CC_String_MicaMenu.HelpText">Clic per aprire il menu contestuale.</sys:String>
 
     <!-- Title bar -->
     <sys:String x:Key="Title_Bar_GoBack_Button">Indietro</sys:String>
@@ -551,9 +551,6 @@
     <sys:String x:Key="Convert_File">File</sys:String>
     <sys:String x:Key="Convert_NewFormat">Nuovo formato</sys:String>
     <sys:String x:Key="Convert_Open_File_Location">Apri percors_o file</sys:String>
-    <sys:String x:Key="Convert_Page_Count">Pagina {0} di {1}</sys:String>
-    <sys:String x:Key="Convert_Previous_Page">Pagina precedente</sys:String>
-    <sys:String x:Key="Convert_Next_Page">Pagina successiva</sys:String>
 
     <sys:String x:Key="Convert_Settings">Impostazioni conversione </sys:String>
     <sys:String x:Key="Convert_Settings.Description">Modifica impostazioni.</sys:String>
@@ -563,8 +560,8 @@
     <sys:String x:Key="Convert_Delete.Description">A conversione completata sposta il file originale nel Cestino.&#x000A;Se il Cestino non è disponibile, il file verrà eliminato definitivamente.</sys:String>
     <sys:String x:Key="Convert_HideUI">Nascondi interfaccia utente</sys:String>
     <sys:String x:Key="Convert_HideUI.Description">Quando Office è in funzione nasconde la finestra di avviso.</sys:String>
-    <sys:String x:Key="Convert_Rows_Per_Page">Righe per pagina</sys:String>
-    <sys:String x:Key="Convert_Rows_Per_Page.Description">Imposta nell'elenco file il numero di file visualizzati per pagina.</sys:String>
+    <sys:String x:Key="Convert_DataGrid_Height">Altezza tabella</sys:String>
+    <sys:String x:Key="Convert_DataGrid_Height.Description">Imposta l'altezza dell'elenco file.</sys:String>
 
     <!-- File types -->
     <!-- Common -->
@@ -670,8 +667,8 @@
     <sys:String x:Key="Hash_Checker_SHA3_256.Description">Abilita/disabilita elaborazione SHA3-256, supportata solo in Windows build 25324 o successiva.</sys:String>
     <sys:String x:Key="Hash_Checker_SHA3_384.Description">Abilita/disabilita elaborazione SHA3-384, supportata solo in Windows build 25324 o successiva.</sys:String>
     <sys:String x:Key="Hash_Checker_SHA3_512.Description">Abilita/disabilita elaborazione SHA3-512, supportata solo in Windows build 25324 o successiva.</sys:String>
-    <sys:String x:Key="Hash_Checker_Rows_Per_Page">Righe per pagina</sys:String>
-    <sys:String x:Key="Hash_Checker_Rows_Per_Page.Description">Imposta nell'elenco file il numero di file visualizzati per pagina.</sys:String>
+    <sys:String x:Key="Hash_Checker_DataGrid_Height">Altezza tabella</sys:String>
+    <sys:String x:Key="Hash_Checker_DataGrid_Height.Description">Imposta l'altezza dell'elenco file.</sys:String>
 
     <sys:String x:Key="Hash_Checker_File_List">Elenco file</sys:String>
     <sys:String x:Key="Hash_Checker_TypeToSearch">Digita per confrontare il valore hash.</sys:String>
@@ -694,13 +691,11 @@
     <sys:String x:Key="Hash_Checker_Open_File_Location">Apri percors_o file</sys:String>
     <sys:String x:Key="Hash_Checker_Copy_Hash_Value">Copia valore _hash</sys:String>
     <sys:String x:Key="Hash_Checker_Create_Hash_File">Crea file h_ash</sys:String>
-    <sys:String x:Key="Hash_Checker_Page_Count">Page {0} di {1}</sys:String>
-    <sys:String x:Key="Hash_Checker_Previous_Page">Pagina precedente</sys:String>
-    <sys:String x:Key="Hash_Checker_Next_Page">Pagina successiva</sys:String>
     <sys:String x:Key="Hash_Checker_CompareMessage">Valori hash controllati per {0} file, {1} riuscito/i, {2} non riuscito/i, {3} ignorato/i.</sys:String>
-    <sys:String x:Key="Hash_Checker_CompareMessage.Failed">Non corrispondono i valori hash per i seguenti file:</sys:String>
-    <sys:String x:Key="Hash_Checker_CompareMessage.Error">Si sono verificati errori durante l'elaborazione dei seguenti file:</sys:String>
-    <sys:String x:Key="Hash_Checker_CompareMessage.Skipped">I seguenti file sono stati ignorati perché non è stato possibile trovare il valore hash:</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult">Verification</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult.Failed">The hash value does not match, or an error occurred during the verification process.</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult.Skipped">This file has been skipped because its hash value could not be found.</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult.Succeeded">Hash value verification passed.</sys:String>
 
     <!-- Settings page -->
     <sys:String x:Key="Settings_General">Generale</sys:String>
@@ -865,7 +860,6 @@
     <sys:String x:Key="Task_Removing_Office">Office verrà rimosso.</sys:String>
     <sys:String x:Key="Task_Repairing_WMI">Riparazione dei componenti WMI...</sys:String>
     <sys:String x:Key="Task_Converting_Documents">Conversione documento/i Office, ne rimangono {0}.</sys:String>
-    <sys:String x:Key="Task_Importing_Files">Importazione dei file,..</sys:String>
     <sys:String x:Key="Task_Computing_Hash">Calcolo hash, {0} file rimanenti.</sys:String>
     <sys:String x:Key="Task_Exporting_Hash">Esportazione risultati...</sys:String>
     <sys:String x:Key="Task_Installing_App">Installazione di {0}...</sys:String>

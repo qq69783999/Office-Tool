@@ -15,11 +15,11 @@
     <sys:String x:Key="Eula.Content">By using this software, you agree to the [Software License Terms]({0}) and the [Microsoft Services Agreement]({1}).&#x000A;&#x000A;This software is strictly for non-commercial use. If you do not agree to these terms, click "No" to exit the application.</sys:String>
 
     <!-- Custom control -->
-    <sys:String x:Key="Yerong_String_ToggleButton.Unset">Unset</sys:String>
-    <sys:String x:Key="Yerong_String_ToggleButton.Off">Off</sys:String>
-    <sys:String x:Key="Yerong_String_ToggleButton.On">On</sys:String>
-    <sys:String x:Key="Yerong_String_MicaMenu.Name">Menu</sys:String>
-    <sys:String x:Key="Yerong_String_MicaMenu.HelpText">Click to open context menu.</sys:String>
+    <sys:String x:Key="CC_String_ToggleButton.Unset">Unset</sys:String>
+    <sys:String x:Key="CC_String_ToggleButton.Off">Off</sys:String>
+    <sys:String x:Key="CC_String_ToggleButton.On">On</sys:String>
+    <sys:String x:Key="CC_String_MicaMenu.Name">Menu</sys:String>
+    <sys:String x:Key="CC_String_MicaMenu.HelpText">Click to open context menu.</sys:String>
 
     <!-- Title bar -->
     <sys:String x:Key="Title_Bar_GoBack_Button">Back</sys:String>
@@ -551,9 +551,6 @@
     <sys:String x:Key="Convert_File">File</sys:String>
     <sys:String x:Key="Convert_NewFormat">New format</sys:String>
     <sys:String x:Key="Convert_Open_File_Location">_Open file location</sys:String>
-    <sys:String x:Key="Convert_Page_Count">Page {0} of {1}</sys:String>
-    <sys:String x:Key="Convert_Previous_Page">Previous page</sys:String>
-    <sys:String x:Key="Convert_Next_Page">Next page</sys:String>
 
     <sys:String x:Key="Convert_Settings">Convert settings</sys:String>
     <sys:String x:Key="Convert_Settings.Description">Adjusting the settings.</sys:String>
@@ -563,8 +560,8 @@
     <sys:String x:Key="Convert_Delete.Description">Move the original file to the Recycle Bin after successful conversion. If the Recycle Bin is not available, the file will be permanently deleted.</sys:String>
     <sys:String x:Key="Convert_HideUI">Hide user interface</sys:String>
     <sys:String x:Key="Convert_HideUI.Description">Hide alert window when Office is working.</sys:String>
-    <sys:String x:Key="Convert_Rows_Per_Page">Rows per page</sys:String>
-    <sys:String x:Key="Convert_Rows_Per_Page.Description">Set the number of files displayed per page in the file list.</sys:String>
+    <sys:String x:Key="Convert_DataGrid_Height">Table height</sys:String>
+    <sys:String x:Key="Convert_DataGrid_Height.Description">Set the height of the file list.</sys:String>
 
     <!-- File types -->
     <!-- Common -->
@@ -670,8 +667,8 @@
     <sys:String x:Key="Hash_Checker_SHA3_256.Description">Enable or disable SHA3-256 computing, only supported on Windows 11 build 25324 or later.</sys:String>
     <sys:String x:Key="Hash_Checker_SHA3_384.Description">Enable or disable SHA3-384 computing, only supported on Windows 11 build 25324 or later.</sys:String>
     <sys:String x:Key="Hash_Checker_SHA3_512.Description">Enable or disable SHA3-512 computing, only supported on Windows 11 build 25324 or later.</sys:String>
-    <sys:String x:Key="Hash_Checker_Rows_Per_Page">Rows per page</sys:String>
-    <sys:String x:Key="Hash_Checker_Rows_Per_Page.Description">Set the number of files displayed per page in the file list.</sys:String>
+    <sys:String x:Key="Hash_Checker_DataGrid_Height">Table height</sys:String>
+    <sys:String x:Key="Hash_Checker_DataGrid_Height.Description">Set the height of the file list.</sys:String>
 
     <sys:String x:Key="Hash_Checker_File_List">File list</sys:String>
     <sys:String x:Key="Hash_Checker_TypeToSearch">Type to compare hash value.</sys:String>
@@ -694,13 +691,11 @@
     <sys:String x:Key="Hash_Checker_Open_File_Location">_Open file(s) location</sys:String>
     <sys:String x:Key="Hash_Checker_Copy_Hash_Value">Copy _hash value</sys:String>
     <sys:String x:Key="Hash_Checker_Create_Hash_File">Create h_ash file(s)</sys:String>
-    <sys:String x:Key="Hash_Checker_Page_Count">Page {0} of {1}</sys:String>
-    <sys:String x:Key="Hash_Checker_Previous_Page">Previous page</sys:String>
-    <sys:String x:Key="Hash_Checker_Next_Page">Next page</sys:String>
     <sys:String x:Key="Hash_Checker_CompareMessage">Checked hash values for {0} file(s), {1} succeeded, {2} failed, {3} skipped.</sys:String>
-    <sys:String x:Key="Hash_Checker_CompareMessage.Failed">The hash values for the following file(s) do not match:</sys:String>
-    <sys:String x:Key="Hash_Checker_CompareMessage.Error">Errors occurred while processing the following file(s):</sys:String>
-    <sys:String x:Key="Hash_Checker_CompareMessage.Skipped">The following file(s) were skipped because the hash value could not be found:</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult">Verification</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult.Failed">The hash value does not match, or an error occurred during the verification process.</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult.Skipped">This file has been skipped because its hash value could not be found.</sys:String>
+    <sys:String x:Key="Hash_Checker_VerificationResult.Succeeded">Hash value verification passed.</sys:String>
 
     <!-- Settings page -->
     <sys:String x:Key="Settings_General">General</sys:String>
@@ -865,7 +860,6 @@
     <sys:String x:Key="Task_Removing_Office">Removing Office...</sys:String>
     <sys:String x:Key="Task_Repairing_WMI">Repairing WMI components...</sys:String>
     <sys:String x:Key="Task_Converting_Documents">Converting Office document(s), {0} remaining.</sys:String>
-    <sys:String x:Key="Task_Importing_Files">Importing files...</sys:String>
     <sys:String x:Key="Task_Computing_Hash">Computing hash, {0} file(s) remaining...</sys:String>
     <sys:String x:Key="Task_Exporting_Hash">Exporting results...</sys:String>
     <sys:String x:Key="Task_Installing_App">Installing {0}...</sys:String>
@@ -977,7 +971,7 @@
     <sys:String x:Key="Err_Folder_Permissions_Incorrect">One or more folder permissions are incorrect, and we were unable to fix them. Please restart your system and try again, or contact technical support for assistance.</sys:String>
     <sys:String x:Key="Err_Installation_Is_In_Progress">Another Office installation is in progress, check the Windows taskbar for status.</sys:String>
     <sys:String x:Key="Err_Installer_Exited">Office Deployment Tool exited abnormally.</sys:String>
-    <sys:String x:Key="Err_Prepare_To_Download_Office">Unable to get Office version information. Please check your Internet connection or proxy settings, then try again.</sys:String>
+    <sys:String x:Key="Err_Prepare_To_Download_Office">Unable to retrieve information about the Office version. Please check your Internet connection or proxy settings, then try again.</sys:String>
     <sys:String x:Key="Err_Create_ISO">No Office installation files were found. Please download installation files first, or select existing installation files, then try again.</sys:String>
     <sys:String x:Key="Err_WPA_Registry">An error was found in the WPA registry. Please follow [the instructions]({0}) to fix the error.</sys:String>
     <sys:String x:Key="Err_Query_Office_Licenses">Unable to query Office licenses. Please try again.</sys:String>
